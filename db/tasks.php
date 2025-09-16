@@ -30,8 +30,8 @@ $tasks = [
     [
         'classname' => '\tool_whoiswho\task\scan_scheduled',
         'blocking'  => 0,
-        'minute'    => '*/5',
-        'hour'      => '*',
+        'minute'    => '5',
+        'hour'      => '2',
         'day'       => '*',
         'dayofweek' => '*',
         'month'     => '*',
