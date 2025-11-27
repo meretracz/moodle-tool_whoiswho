@@ -42,6 +42,7 @@ $string['settings:heading:reports_desc'] = 'Configure options here that will be 
 $string['settings:whoiswhoconfig'] = 'Configuration';
 $string['settings:profilefields'] = 'Profile fields';
 $string['settings:profilefields_desc'] = 'Select the profile fields you want to display on the dashboard.';
+$string['settings:profilefields_none'] = '<i>You have no profile fields configured.</i>';
 
 // Contexts.
 $string['contextsystem'] = 'System context';

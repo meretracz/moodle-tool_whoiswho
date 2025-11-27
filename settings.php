@@ -45,6 +45,7 @@ if ($hassiteconfig) {
     );
 
     if ($ADMIN->fulltree) {
+        $profilefields = helper::get_profile_fields_menu();
 
         $reportsheading = new admin_setting_heading(
             'tool_whoiswho/reportsheading',
@@ -53,14 +54,22 @@ if ($hassiteconfig) {
         );
         $settings->add($reportsheading);
 
-        // Add profilefield options.
-        $profilefieldoptions = new admin_setting_configmultiselect(
-            'tool_whoiswho/profilefields',
-            get_string('settings:profilefields', 'tool_whoiswho'),
-            get_string('settings:profilefields_desc', 'tool_whoiswho'),
-            [],
-            helper::get_profile_fields_menu(),
-        );
+        if (!empty($profilefields)) {
+            // Add profilefield options.
+            $profilefieldoptions = new admin_setting_configmultiselect(
+                    'tool_whoiswho/profilefields',
+                    get_string('settings:profilefields', 'tool_whoiswho'),
+                    get_string('settings:profilefields_desc', 'tool_whoiswho'),
+                    [],
+                    $profilefields,
+            );
+        } else {
+            $profilefieldoptions = new admin_setting_description(
+                    'tool_whoiswho/profilefields',
+                    get_string('settings:profilefields', 'tool_whoiswho'),
+                    get_string('settings:profilefields_none', 'tool_whoiswho')
+            );
+        }
         $settings->add($profilefieldoptions);
 
         // Scanner options.
