@@ -35,7 +35,6 @@ use moodleform;
  * Form to select permission (inherit/allow/prevent/prohibit) per role for a capability.
  */
 class fix_issue_form extends moodleform {
-
     /**
      * Define the form elements.
      *
@@ -81,16 +80,16 @@ class fix_issue_form extends moodleform {
                     default => 'secondary'
                 };
                 $enhancedlabel .= ' ' . \html_writer::tag(
-                        'span',
-                        get_string('form:current', 'tool_whoiswho') . ': ' . $currenttext,
-                        ['class' => "badge badge-$badge ml-2"]
-                    );
+                    'span',
+                    get_string('form:current', 'tool_whoiswho') . ': ' . $currenttext,
+                    ['class' => "badge badge-$badge ml-2"]
+                );
             } else {
                 $enhancedlabel .= ' ' . \html_writer::tag(
-                        'span',
-                        get_string('form:current', 'tool_whoiswho') . ': ' . $currenttext,
-                        ['class' => 'text-muted ml-2']
-                    );
+                    'span',
+                    get_string('form:current', 'tool_whoiswho') . ': ' . $currenttext,
+                    ['class' => 'text-muted ml-2']
+                );
             }
 
             $mform->addElement('select', "perm[$rid]", $enhancedlabel, $permoptions);
@@ -137,5 +136,4 @@ class fix_issue_form extends moodleform {
 
         $this->add_action_buttons(true, get_string('savechanges'));
     }
-
 }

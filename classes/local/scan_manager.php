@@ -36,7 +36,6 @@ namespace tool_whoiswho\local;
  * @author    Luuk Verhoeven
  **/
 class scan_manager {
-
     /**
      * Executes a scan to analyze capability issues, identify conflicts and overlaps,
      * and records findings in the database for the provided context.
@@ -150,7 +149,6 @@ class scan_manager {
                 'meta' => json_encode(['pairs' => $count, 'new' => $newfind, 'updated' => $updfind]),
             ];
             $DB->update_record('tool_whoiswho_scan', $scanupd);
-
         } catch (\Throwable $e) {
             $DB->update_record(
                 'tool_whoiswho_scan',
@@ -729,7 +727,6 @@ class scan_manager {
                     ])),
                 ]
             );
-
         } catch (\Throwable $e) {
             $DB->update_record(
                 'tool_whoiswho_scan',
@@ -909,5 +906,4 @@ class scan_manager {
             }
         }
     }
-
 }

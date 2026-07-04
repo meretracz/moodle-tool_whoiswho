@@ -37,7 +37,6 @@ use tool_whoiswho\local\scan_manager;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class capability_issue_scanner extends base_scanner {
-
     /** @var int|null Current scanid used for persistence */
     protected ?int $scanid = null;
 
@@ -120,7 +119,6 @@ class capability_issue_scanner extends base_scanner {
 
             // 5) Finalize scan success.
             $this->finalize_scan_success($this->scanid, $meta, $counters);
-
         } catch (\Throwable $e) {
             // 6) Finalize scan failure and rethrow.
             $this->finalize_scan_failure($this->scanid, $e);
@@ -425,5 +423,4 @@ class capability_issue_scanner extends base_scanner {
     public function store_results(): void {
         // No-op: capability_issue_scanner persists through scan_manager during execution.
     }
-
 }

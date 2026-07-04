@@ -36,7 +36,6 @@ namespace tool_whoiswho\task;
  * @author      Vincent Cornelis
  **/
 class scan_scheduled extends \core\task\scheduled_task {
-
     /**
      * Retrieves the name of the task.
      *
@@ -55,5 +54,4 @@ class scan_scheduled extends \core\task\scheduled_task {
     public function execute(): void {
         \tool_whoiswho\local\scan_manager::run();
     }
-
 }

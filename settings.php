@@ -31,7 +31,6 @@ defined('MOODLE_INTERNAL') || die;
 global $ADMIN;
 
 if ($hassiteconfig) {
-
     $category = new admin_category(
         'tool_whoiswho',
         get_string('pluginname', 'tool_whoiswho'),
@@ -57,17 +56,17 @@ if ($hassiteconfig) {
         if (!empty($profilefields)) {
             // Add profilefield options.
             $profilefieldoptions = new admin_setting_configmultiselect(
-                    'tool_whoiswho/profilefields',
-                    get_string('settings:profilefields', 'tool_whoiswho'),
-                    get_string('settings:profilefields_desc', 'tool_whoiswho'),
-                    [],
-                    $profilefields,
+                'tool_whoiswho/profilefields',
+                get_string('settings:profilefields', 'tool_whoiswho'),
+                get_string('settings:profilefields_desc', 'tool_whoiswho'),
+                [],
+                $profilefields,
             );
         } else {
             $profilefieldoptions = new admin_setting_description(
-                    'tool_whoiswho/profilefields',
-                    get_string('settings:profilefields', 'tool_whoiswho'),
-                    get_string('settings:profilefields_none', 'tool_whoiswho')
+                'tool_whoiswho/profilefields',
+                get_string('settings:profilefields', 'tool_whoiswho'),
+                get_string('settings:profilefields_none', 'tool_whoiswho')
             );
         }
         $settings->add($profilefieldoptions);
@@ -109,7 +108,6 @@ if ($hassiteconfig) {
             [CONTEXT_SYSTEM, CONTEXT_COURSE, CONTEXT_MODULE],
             $contextoptions
         ));
-
     }
 
     $ADMIN->add('tool_whoiswho', $settings);
@@ -124,5 +122,4 @@ if ($hassiteconfig) {
     );
 
     $ADMIN->add('tool_whoiswho', $dashboard);
-
 }

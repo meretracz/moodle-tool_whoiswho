@@ -42,7 +42,6 @@ use table_sql;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class users_overview_table extends table_sql {
-
     use profile_fields_trait;
 
     /** @var array Filter values */
@@ -262,5 +261,4 @@ class users_overview_table extends table_sql {
 
         return html_writer::link($url, $text, ['class' => $class]);
     }
-
 }

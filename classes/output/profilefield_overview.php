@@ -38,7 +38,6 @@ use tool_whoiswho\table\profilefield_overview_table;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class profilefield_overview implements renderable, templatable {
-
     /** @var string Field name */
     protected string $fieldname;
 
@@ -112,5 +111,4 @@ class profilefield_overview implements renderable, templatable {
             'tablehtml' => $tablehtml,
         ];
     }
-
 }

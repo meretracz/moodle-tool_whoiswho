@@ -32,7 +32,6 @@ namespace tool_whoiswho\local\manager;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class capability_manager {
-
     /**
      * Get the count of unresolved issues (excluding pure overlaps)
      *
@@ -169,5 +168,4 @@ class capability_manager {
 
         return $stats;
     }
-
 }

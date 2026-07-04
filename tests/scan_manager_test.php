@@ -41,7 +41,6 @@ use tool_whoiswho\local\scan_manager;
  * @author      Luuk Verhoeven
  **/
 class scan_manager_test extends advanced_testcase {
-
     /**
      * Sets up the testing environment before each test is run.
      *
@@ -228,5 +227,4 @@ class scan_manager_test extends advanced_testcase {
         // No conflict expected: child ALLOW is more specific than parent PREVENT.
         $this->assertArrayNotHasKey($cap, $ctxpayload['conflicts']);
     }
-
 }

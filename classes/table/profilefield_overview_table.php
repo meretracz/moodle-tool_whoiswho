@@ -41,7 +41,6 @@ use flexible_table;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class profilefield_overview_table extends flexible_table {
-
     /** @var string Field name */
     protected string $fieldname;
 
@@ -166,8 +165,10 @@ class profilefield_overview_table extends flexible_table {
             }
         }
 
-        return html_writer::link($url, get_string('profilefield_overview:viewusers', 'tool_whoiswho'),
-            ['class' => 'btn btn-sm btn-outline-primary']);
+        return html_writer::link(
+            $url,
+            get_string('profilefield_overview:viewusers', 'tool_whoiswho'),
+            ['class' => 'btn btn-sm btn-outline-primary']
+        );
     }
-
 }

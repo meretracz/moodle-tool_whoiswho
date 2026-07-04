@@ -32,7 +32,6 @@ namespace tool_whoiswho\local\scanner;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 abstract class base_scanner {
-
     /** @var array Scan results */
     protected array $results = [];
 
@@ -199,5 +198,4 @@ abstract class base_scanner {
 
         $DB->insert_record('tool_whoiswho_scan', $scan);
     }
-
 }

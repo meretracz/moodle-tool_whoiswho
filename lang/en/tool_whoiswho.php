@@ -96,7 +96,7 @@ $string['capability_issue_scanner_desc'] = 'Detects conflicts at user/context le
 
 // Notices.
 $string['notice:queued_overlap_scan'] = 'Overlap scan queued. It will run shortly via cron.';
-$string['notice:queued_user_scan'] = 'User recheck queued. It will run shortly via cron.'; // Legacy
+$string['notice:queued_user_scan'] = 'User recheck queued. It will run shortly via cron.'; // Legacy.
 $string['notice:completed_user_scan'] = 'User recheck completed.';
 $string['notice:failed_user_scan'] = 'User recheck failed: {$a}';
 

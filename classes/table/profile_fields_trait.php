@@ -28,7 +28,6 @@ namespace tool_whoiswho\table;
  * Trait providing shared functionality for handling profile fields in tables.
  */
 trait profile_fields_trait {
-
     /** @var array IDs of custom profile fields to display */
     protected array $profilefieldids = [];
 
@@ -83,14 +82,13 @@ trait profile_fields_trait {
         if ($fullname !== '') {
             $like = '%' . $fullname . '%';
             $where = '(' . $DB->sql_like(
-                    $DB->sql_concat('u.firstname', '" "', 'u.lastname'),
-                    ':fn',
-                    false
-                ) . ')';
+                $DB->sql_concat('u.firstname', '" "', 'u.lastname'),
+                ':fn',
+                false
+            ) . ')';
             $params['fn'] = $like;
         }
 
         return [$where, $params];
     }
-
 }

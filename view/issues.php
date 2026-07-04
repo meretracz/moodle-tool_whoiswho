@@ -64,7 +64,7 @@ $urlparams = [
     'status' => $status,
 ];
 if ($useridscsv !== '') {
-    $urlparams['userids'] = $useridscsv; // scalar CSV
+    $urlparams['userids'] = $useridscsv; // Scalar CSV.
 }
 $url = new moodle_url('/admin/tool/whoiswho/view/issues.php', $urlparams);
 
