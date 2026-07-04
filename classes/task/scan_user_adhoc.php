@@ -24,13 +24,10 @@
 
 namespace tool_whoiswho\task;
 
-defined('MOODLE_INTERNAL') || die();
-
 /**
  * Adhoc task to scan overlaps and conflicts for a single user.
  */
 class scan_user_adhoc extends \core\task\adhoc_task {
-
     /**
      * Name for admin UI.
      *
@@ -53,4 +50,3 @@ class scan_user_adhoc extends \core\task\adhoc_task {
         \tool_whoiswho\local\scan_manager::run_users(null, [$userid], (int) $this->get_userid());
     }
 }
-

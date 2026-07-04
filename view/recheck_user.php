@@ -48,7 +48,6 @@ try {
     } else {
         redirect(new moodle_url('/admin/tool/whoiswho/view/issues.php'), $message);
     }
-
 } catch (Throwable $e) {
     $message = get_string('notice:failed_user_scan', 'tool_whoiswho', $e->getMessage());
     if ($returnurl) {

@@ -36,7 +36,6 @@ namespace tool_whoiswho;
  * @author      Vincent Cornelis
  **/
 class helper {
-
     /**
      * Get profile fields suitable for use in a dropdown menu.
      *
@@ -51,7 +50,5 @@ class helper {
             'name ASC',
             'id, name'
         );
-
     }
-
 }

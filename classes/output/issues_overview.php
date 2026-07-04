@@ -39,7 +39,6 @@ use tool_whoiswho\table\issues_table;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class issues_overview implements renderable, templatable {
-
     /** @var array Filter values */
     protected array $filters = [];
 
@@ -106,5 +105,4 @@ class issues_overview implements renderable, templatable {
                 || ($this->filters['status'] ?? '') !== '',
         ];
     }
-
 }

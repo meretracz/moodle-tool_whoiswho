@@ -398,7 +398,9 @@ class issues_table extends table_sql {
         unset($basefilters2['userids']);
         $returnurl = new moodle_url('/admin/tool/whoiswho/view/issues.php', $basefilters2);
         if (!empty($this->filters['userids'])) {
-            $uids = is_array($this->filters['userids']) ? $this->filters['userids'] : explode(',', (string) $this->filters['userids']);
+            $uids = is_array($this->filters['userids'])
+                ? $this->filters['userids']
+                : explode(',', (string) $this->filters['userids']);
             $csv = implode(',', array_map('intval', $uids));
             if ($csv !== '') {
                 $returnurl->param('userids', $csv);
@@ -411,12 +413,21 @@ class issues_table extends table_sql {
         ]);
 
         $out = [];
-        $out[] = html_writer::link($fixurl, get_string('action:changepermission', 'tool_whoiswho'),
-            ['class' => 'btn btn-sm btn-outline-primary mb-1']);
-        $out[] = html_writer::link($roleurl, get_string('action:changerole', 'tool_whoiswho'),
-            ['class' => 'btn btn-sm btn-outline-secondary mb-1']);
-        $out[] = html_writer::link($recheckurl, get_string('action:recheck', 'tool_whoiswho'),
-            ['class' => 'btn btn-sm btn-outline-info mb-1']);
+        $out[] = html_writer::link(
+            $fixurl,
+            get_string('action:changepermission', 'tool_whoiswho'),
+            ['class' => 'btn btn-sm btn-outline-primary mb-1']
+        );
+        $out[] = html_writer::link(
+            $roleurl,
+            get_string('action:changerole', 'tool_whoiswho'),
+            ['class' => 'btn btn-sm btn-outline-secondary mb-1']
+        );
+        $out[] = html_writer::link(
+            $recheckurl,
+            get_string('action:recheck', 'tool_whoiswho'),
+            ['class' => 'btn btn-sm btn-outline-info mb-1']
+        );
 
         return implode(' ', $out);
     }
@@ -459,5 +470,4 @@ class issues_table extends table_sql {
             default => ['label' => get_string('unknown'), 'color' => 'light'],
         };
     }
-
 }

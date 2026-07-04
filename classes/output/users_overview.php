@@ -39,7 +39,6 @@ use tool_whoiswho\table\users_overview_table;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class users_overview implements renderable, templatable {
-
     /** @var array Filter values */
     protected array $filters = [];
 
@@ -127,5 +126,4 @@ class users_overview implements renderable, templatable {
             'hasfilters' => !empty($this->filters['fullname']),
         ];
     }
-
 }

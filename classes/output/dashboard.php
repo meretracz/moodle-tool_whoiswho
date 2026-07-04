@@ -41,7 +41,6 @@ use tool_whoiswho\local\manager\capability_manager;
  * @author      Vincent Cornelis
  **/
 class dashboard implements renderable, templatable {
-
     /**
      * Gather data to export to the mustache template.
      *
@@ -98,8 +97,10 @@ class dashboard implements renderable, templatable {
                     // Get statistics for this profile field.
                     $pfstats = capability_manager::get_profile_field_stats($pfid);
 
-                    $profilefieldlink = new \moodle_url('/admin/tool/whoiswho/view/profilefield_overview.php',
-                        ['field' => 'profile_field_' . $field->shortname]);
+                    $profilefieldlink = new \moodle_url(
+                        '/admin/tool/whoiswho/view/profilefield_overview.php',
+                        ['field' => 'profile_field_' . $field->shortname]
+                    );
 
                     $items[] = [
                         'cardheader' => s($field->name),
@@ -111,7 +112,7 @@ class dashboard implements renderable, templatable {
             }
         }
 
-        return array_map(function($item) {
+        return array_map(function ($item) {
             return [
                 'cardheader' => $item['cardheader'],
                 'cardvalue' => $item['cardvalue'],
@@ -119,7 +120,5 @@ class dashboard implements renderable, templatable {
                 'overviewurl' => $item['overviewurl'],
             ];
         }, $items);
-
     }
-
 }

@@ -39,7 +39,6 @@ use tool_whoiswho\form\fix_issue_form;
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class fix_issue implements renderable, templatable {
-
     /** @var object Finding record */
     protected object $finding;
 
